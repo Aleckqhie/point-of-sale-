@@ -1,0 +1,7 @@
+
+*.log
+*.exe
+*.out
+*.o
+transactions.txt
+summary.bin
